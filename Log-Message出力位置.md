@@ -1,8 +1,7 @@
 ■问题描述
-Job启动后看不到出力的log内容
+Job调用Log-Message后，DevStudio中没有出力的log内容
 
 ■回答
-
 Job是在BatchApp Node上执行，因此log也是出力在BatchApp的Node上，所以在DevStudio中看不到BatchApp Node上的Log
 ![image](https://user-images.githubusercontent.com/40163621/217984024-fea922dc-3d88-455a-8141-ed660e4896a3.png)
 https://docs-previous.pega.com/reference/87/log-message-method
